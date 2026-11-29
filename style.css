@@ -223,9 +223,12 @@ color: #ffffff;
 /* Christmas red background */
 background: linear-gradient(
 135deg,
-#a80000,
+/*#a80000,
 #d41414,
-#a80000
+#a80000 */
+#750101,
+#691010,
+#5e0d0d
 );
 
 /* Gold border */
