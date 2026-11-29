@@ -209,27 +209,26 @@ main {
    CHRISTMAS HOLIDAY SPECIALS HEADING
    ========================================= */
 .holiday-heading {
-position: relative;
-text-align: center;
+    position: relative;
+    text-align: center;
 
-/* Large lettering */
-font-size: 54px;
-font-weight: 900;
-letter-spacing: 3px;
+    /* Dickens / Victorian Christmas lettering */
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 54px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    line-height: 1.3;
 
-/* White lettering */
-color: #ffffff;
+    /* White lettering */
+    color: #ffffff;
 
-/* Christmas red background */
-background: linear-gradient(
-135deg,
-/*#a80000,
-#d41414,
-#a80000 */
-#750101,
-#691010,
-#5e0d0d
-);
+    /* Rich Christmas burgundy background */
+    background: linear-gradient(
+        135deg,
+        #750101,
+        #691010,
+        #5e0d0d
+    );
 
 /* Gold border */
 border: 5px double #e6bd45;
