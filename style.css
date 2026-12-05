@@ -253,7 +253,7 @@ overflow: hidden;
 /* Snowflakes across the TOP */
 
 .holiday-heading::before {
-content: "🎄  ❄  ✦  ❄  ✦  ❄  ✦  ❄  🎄";
+content: "❄  ✦  ❄  ✦  ❄  ✦  ❄";
 position: absolute;
 top: 8px;
 left: 0;
@@ -268,7 +268,7 @@ pointer-events: none;
 /* Snowflakes across the BOTTOM */
 
 .holiday-heading::after {
-content: "🎄  ❄  ✦  ❄  ✦  ❄  ✦  ❄  🎄";
+content: "❄  ✦  ❄  ✦  ❄  ✦  ❄";
 position: absolute;
 bottom: 8px;
 left: 0;
