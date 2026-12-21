@@ -209,26 +209,24 @@ main {
    CHRISTMAS HOLIDAY SPECIALS HEADING
    ========================================= */
 .holiday-heading {
-    position: relative;
-    text-align: center;
+position: relative;
+text-align: center;
 
-    /* Dickens / Victorian Christmas lettering */
-    font-family: 'Cinzel Decorative', serif;
-    font-size: 54px;
-    font-weight: 900;
-    letter-spacing: 3px;
-    line-height: 1.3;
+/* Large lettering */
+font-size: 54px;
+font-weight: 900;
+letter-spacing: 3px;
 
-    /* White lettering */
-    color: #ffffff;
+/* White lettering */
+color: #ffffff;
 
-    /* Rich Christmas burgundy background */
-    background: linear-gradient(
-        135deg,
-        #d30202,
-        #c20202,
-        #a90202
-    );
+/* Christmas red background */
+background: linear-gradient(
+135deg,
+#d30202,
+#c20202,
+#a90202
+);
 
 /* Gold border */
 border: 5px double #e6bd45;
@@ -253,7 +251,7 @@ overflow: hidden;
 /* Snowflakes across the TOP */
 
 .holiday-heading::before {
-content: "🎄  ❄  ✦  ❄  ✦  ❄  ✦  ❄  🎄";
+content: “❄  ✦  ❄  ✦  ❄  ✦  ❄”;
 position: absolute;
 top: 8px;
 left: 0;
@@ -268,7 +266,7 @@ pointer-events: none;
 /* Snowflakes across the BOTTOM */
 
 .holiday-heading::after {
-content: "🎄  ❄  ✦  ❄  ✦  ❄  ✦  ❄  🎄";
+content: “❄  ✦  ❄  ✦  ❄  ✦  ❄”;
 position: absolute;
 bottom: 8px;
 left: 0;
@@ -459,10 +457,159 @@ section h2,h3 {
   box-shadow: 0 2px 8px rgba(0,0,0,0.2);
 }
 
+/* =========================================
+COFFEE & ESPRESSO DRINK MENU
+========================================= */
+
+.drinks-page {
+padding: 20px;
+}
+
+/* INTRODUCTION */
+
+.drinks-intro {
+max-width: 1000px;
+margin: 25px auto 30px;
+padding: 0 20px;
+text-align: center;
+}
+
+.drinks-intro h2 {
+font-family: 'Oswald', sans-serif;
+font-size: 38px;
+color: #5c3d2e;
+margin-bottom: 5px;
+}
+
+.drinks-intro p {
+font-family: 'Roboto Condensed', sans-serif;
+font-size: 18px;
+line-height: 1.6;
+color: #333;
+}
+
+.drinks-intro .spanish-subtitle {
+font-family: 'Dancing Script', cursive;
+font-size: 27px;
+color: #8b5e3c;
+margin-top: 0;
+margin-bottom: 15px;
+}
+
+/* MENU CONTAINER */
+
+.drinks-menu-container {
+max-width: 1100px;
+margin: 30px auto;
+padding: 30px;
+
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 35px;
+
+background-color: #fff;
+border: 3px solid #b89b67;
+border-radius: 10px;
+
+box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+}
+
+/* MENU COLUMNS */
+
+.drinks-menu-column {
+padding: 10px 22px;
+}
+
+.drinks-menu-column:first-child {
+border-right: 2px solid #d6c4a3;
+}
+
+/* MENU HEADINGS */
+
+.drinks-menu-heading {
+text-align: center;
+margin-bottom: 25px;
+padding-bottom: 12px;
+border-bottom: 3px solid #b89b67;
+}
+
+.drinks-menu-heading h2 {
+font-family: 'Oswald', sans-serif;
+font-size: 35px;
+font-weight: 700;
+margin: 0;
+letter-spacing: 1px;
+}
+
+.drinks-menu-heading p {
+font-family: 'Dancing Script', cursive;
+font-size: 25px;
+margin: 0;
+}
+
+.drinks-menu-heading.hot-heading h2 {
+color: #742b2b;
+}
+
+.drinks-menu-heading.cold-heading h2 {
+color: #5c3d2e;
+}
+
+/* INDIVIDUAL DRINKS */
+
+.drinks-menu-column .drink-item {
+position: relative;
+margin-bottom: 18px;
+padding-left: 25px;
+}
+
+.drinks-menu-column .drink-item::before {
+content: "❧";
+position: absolute;
+left: 0;
+top: -2px;
+color: #8b5e3c;
+font-size: 20px;
+}
+
+.drinks-menu-column .drink-item h3 {
+font-family: 'Oswald', sans-serif;
+font-size: 19px;
+font-weight: 600;
+color: #5c3d2e;
+margin: 0;
+text-align: left;
+}
+
+.drinks-menu-column .drink-item p {
+font-family: 'Roboto Condensed', sans-serif;
+font-size: 16px;
+color: #453c30;
+line-height: 1.4;
+margin: 2px 0 0;
+text-align: left;
+}
+
+/* SEASONAL DRINKS */
+
+.drinks-menu-column .seasonal h3 {
+color: #a34b35;
+}
+
+.drinks-menu-column .seasonal-note {
+font-family: 'Dancing Script', cursive;
+font-size: 21px;
+color: #742b2b;
+text-align: center;
+margin-top: 20px;
+}
+
 
 /* Mobile Responsive Design */
 
 @media (max-width: 768px) {
+
+  
 
      /* Stack menu columns vertically */
    .menu-columns {
@@ -587,4 +734,52 @@ letter-spacing: 4px;
       height: 100px;
    }
    
+   /* drinks menu */
+
+   .drinks-page {
+    padding: 10px;
+}
+
+.drinks-intro {
+    margin-top: 20px;
+    padding: 0 10px;
+}
+
+.drinks-intro h2 {
+    font-size: 31px;
+}
+
+.drinks-intro p {
+    font-size: 16px;
+}
+
+.drinks-menu-container {
+    grid-template-columns: 1fr;
+    margin: 15px auto;
+    padding: 15px;
+    gap: 20px;
+}
+
+.drinks-menu-column {
+    padding: 10px;
+}
+
+.drinks-menu-column:first-child {
+    border-right: none;
+    border-bottom: 2px solid #d6c4a3;
+    padding-bottom: 30px;
+}
+
+.drinks-menu-heading h2 {
+    font-size: 30px;
+}
+
+.drinks-menu-column .drink-item h3 {
+    font-size: 18px;
+}
+
+.drinks-menu-column .drink-item p {
+    font-size: 15px;
+}
+
 }
