@@ -704,9 +704,7 @@ margin-top: 0;
     padding: 20px;
 }
 
-
 /* INTRODUCTION */
-
 .breakfast-intro {
     max-width: 1000px;
     margin: 25px auto 30px;
@@ -736,56 +734,32 @@ margin-top: 0;
     margin-bottom: 15px;
 }
 
-
 /* MENU CONTAINER */
-
 .breakfast-menu-container {
-
     max-width: 1150px;
     margin: 30px auto;
-
     padding: 30px;
-
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     gap: 35px;
-
     background-color: #fff;
-
     border: 3px solid #b89b67;
-
     border-radius: 10px;
-
     box-shadow: 0 5px 18px rgba(0,0,0,0.12);
-
 }
-
 
 /* MENU COLUMNS */
-
 .breakfast-menu-column {
-
     padding: 10px 22px;
-
 }
-
 .breakfast-menu-column:first-child {
-
     border-right: 2px solid #d6c4a3;
-
 }
-
 
 /* FEATURE IMAGE */
-
 .breakfast-feature-image {
-
     margin-bottom: 30px;
-
     text-align: center;
-
 }
 
 .breakfast-feature-image img {
@@ -808,7 +782,6 @@ margin-top: 0;
 .breakfast-section:last-child {
     border-bottom: none;
 }
-
 
 /* SECTION HEADINGS */
 .breakfast-section-heading {
@@ -842,175 +815,100 @@ margin-top: 0;
 }
 
 .breakfast-section-heading .breakfast-spanish {
-
     font-family: 'Dancing Script', cursive;
-
     font-size: 18px;
-
     color: #8b5e3c;
-
 }
-
 
 /* STREET FOOD HEADING */
-
 .breakfast-section-heading .street-food-heading {
-
     display: inline-block;
-
     background-color: #742b2b;
-
     color: white;
-
     padding: 10px 14px;
-
     font-size: 25px;
-
 }
 
-
 /* MENU ITEMS */
-
 .breakfast-item {
-
     margin-bottom: 16px;
-
 }
 
 .breakfast-item-top {
-
     display: flex;
-
     justify-content: space-between;
-
     align-items: baseline;
-
     gap: 12px;
-
 }
 
 .breakfast-item h3 {
-
     font-family: 'Oswald', sans-serif;
-
     font-size: 19px;
-
     font-weight: 500;
-
     color: #742b2b;
-
     text-align: left;
-
     margin: 0;
-
     text-transform: uppercase;
-
 }
 
 .breakfast-item-top span {
-
     font-family: 'Roboto Condensed', sans-serif;
-
     font-size: 17px;
-
     font-weight: 500;
-
     color: #742b2b;
-
     white-space: nowrap;
-
 }
 
 .breakfast-item p {
-
     font-family: 'Roboto Condensed', sans-serif;
-
     font-size: 15px;
-
     font-style: italic;
-
     line-height: 1.35;
-
     color: #743b30;
-
     text-align: left;
-
     margin: 3px 0 0;
-
 }
 
 .breakfast-item .breakfast-subtitle {
-
     text-transform: uppercase;
-
     letter-spacing: 1px;
-
 }
 
-
 /* WEEKEND SPECIAL BANNER */
-
 .breakfast-special-banner {
-
     max-width: 850px;
-
     margin: 30px auto 15px;
-
     text-align: center;
-
 }
 
 .breakfast-special-banner h2 {
-
     display: inline-block;
-
     background-color: #742b2b;
-
     color: white;
-
     font-family: 'Oswald', sans-serif;
-
     font-size: 19px;
-
     padding: 12px 20px;
-
     margin: 0;
-
 }
 
 .breakfast-special-banner p {
-
     color: #742b2b;
-
     font-size: 20px;
-
     letter-spacing: 5px;
-
     margin: 8px 0;
-
 }
 
-
 /* CLOSING MESSAGE */
-
 .breakfast-closing {
-
     text-align: center;
-
     margin: 15px auto 30px;
-
 }
 
 .breakfast-closing p {
-
     font-family: 'Dancing Script', cursive;
-
     font-size: 25px;
-
     color: #a34b35;
-
 }
-
 /* End breakfast */
 
 /* Start lunch */
@@ -1059,414 +957,239 @@ margin-top: 0;
 /* MENU CONTAINER */
 
 .fusion-menu-container {
-
     max-width: 1150px;
-
     margin: 30px auto;
-
     padding: 30px;
-
     display: grid;
-
     grid-template-columns: 0.8fr 1.2fr;
-
     gap: 30px;
-
     background-color: #fff;
-
     border: 3px solid #b89b67;
-
     border-radius: 10px;
-
     box-shadow: 0 5px 18px rgba(0,0,0,0.12);
-
 }
 
-
 /* LOGO COLUMN */
-
 .fusion-logo-column {
-
     padding: 10px;
-
     border-right: 2px solid #d6c4a3;
-
 }
 
 .fusion-logo-image {
-
     text-align: center;
-
     margin-bottom: 30px;
-
 }
 
 .fusion-logo-image img {
-
     width: 100%;
-
     max-width: 240px;
-
     height: auto;
-
     object-fit: contain;
-
     display: block;
-
     margin: 0 auto;
-
     border-radius: 5px;
-
 }
-
 
 /* MENU COLUMN */
-
 .fusion-menu-column {
-
     padding: 10px 15px;
-
 }
 
-
 /* MENU SECTIONS */
-
 .fusion-section {
-
     margin-bottom: 30px;
-
     padding-bottom: 20px;
-
     border-bottom: 2px solid #d6c4a3;
-
 }
 
 .fusion-section:last-child {
-
     border-bottom: none;
-
 }
 
-
 /* SECTION HEADINGS */
-
 .fusion-section-heading {
-
     margin-bottom: 18px;
-
 }
 
 .fusion-section-heading h2 {
-
     font-family: 'Oswald', sans-serif;
-
     font-size: 32px;
-
     font-weight: 700;
-
     color: #742b2b;
-
     text-align: left;
-
     margin: 0;
-
     letter-spacing: 1px;
-
 }
 
 .fusion-section-heading p {
-
     font-family: 'Dancing Script', cursive;
-
     font-size: 20px;
-
     color: #8b5e3c;
-
     text-align: left;
-
     margin: 0;
-
 }
-
 
 /* MENU ITEMS */
 
 .fusion-item {
-
     margin-bottom: 17px;
-
 }
 
 .fusion-item-top {
-
     display: flex;
-
     justify-content: space-between;
-
     align-items: baseline;
-
     gap: 12px;
-
 }
 
 .fusion-item h3 {
-
     font-family: 'Roboto Condensed', sans-serif;
-
     font-size: 19px;
-
     font-weight: 500;
-
     color: #742b2b;
-
     text-align: left;
-
     margin: 0;
-
     text-transform: uppercase;
-
 }
 
 .fusion-item-top span {
-
     font-family: 'Roboto Condensed', sans-serif;
-
     font-size: 17px;
-
     color: #742b2b;
-
     white-space: nowrap;
-
 }
 
 .fusion-item p {
-
     font-family: 'Roboto Condensed', sans-serif;
-
     font-size: 14px;
-
     font-style: italic;
-
     line-height: 1.4;
-
     color: #743b30;
-
     text-align: left;
-
     margin: 3px 0 0;
-
 }
 
 .fusion-item .fusion-spanish {
-
     font-family: 'Dancing Script', cursive;
-
     font-size: 17px;
-
     color: #8b5e3c;
-
 }
-
 
 /* NICARAGUA-PHILLY FUSION */
 
 .fusion-main-section {
-
     grid-column: 1 / -1;
-
     padding-top: 25px;
-
     border-top: 3px solid #742b2b;
-
 }
 
-
 /* MAIN FUSION HEADING */
-
 .fusion-main-heading {
-
     text-align: center;
-
     margin-bottom: 30px;
-
     position: relative;
-
 }
 
 .fusion-main-heading h2 {
-
     font-family: 'Oswald', sans-serif;
-
     font-size: 55px;
-
     font-weight: 700;
-
     color: #742b2b;
-
     margin: 0;
-
     line-height: 1;
-
     letter-spacing: 2px;
-
 }
 
 .fusion-main-heading h3 {
-
     font-family: 'Oswald', sans-serif;
-
     font-size: 45px;
-
     font-weight: 600;
-
     color: #742b2b;
-
     margin: 0;
-
     line-height: 1.1;
-
     letter-spacing: 2px;
-
 }
 
 .fusion-main-heading p {
-
     font-family: 'Dancing Script', cursive;
-
     font-size: 24px;
-
     color: #8b5e3c;
-
     margin: 5px 0;
-
 }
 
-
 /* FUSION TWO COLUMNS */
-
 .fusion-main-grid {
-
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     gap: 40px;
-
 }
 
 .fusion-main-column {
-
     padding: 10px 20px;
-
 }
 
 .fusion-main-column:first-child {
-
     border-right: 2px solid #d6c4a3;
-
 }
 
-
 /* ORDER MESSAGE */
-
 .fusion-order-message {
-
     text-align: center;
-
     margin: 30px auto;
-
     padding: 15px;
-
     border-top: 2px solid #b89b67;
-
     border-bottom: 2px solid #b89b67;
-
 }
 
 .fusion-order-message h2 {
-
     font-family: 'Oswald', sans-serif;
-
     font-size: 24px;
-
     color: #742b2b;
-
     margin: 0;
-
 }
 
 .fusion-order-message p {
-
     font-family: 'Roboto Condensed', sans-serif;
-
     font-size: 17px;
-
     color: #742b2b;
-
     margin: 5px 0;
-
 }
-
 
 /* WEEKEND SPECIALS */
 
 .fusion-special-banner {
-
     text-align: center;
-
     margin: 30px auto 15px;
-
 }
 
 .fusion-special-banner h2 {
-
     display: inline-block;
-
     background-color: #742b2b;
-
     color: white;
-
     font-family: 'Oswald', sans-serif;
-
     font-size: 20px;
-
     padding: 12px 20px;
-
     margin: 0;
-
 }
 
 .fusion-special-banner p {
-
     color: #742b2b;
-
     font-size: 20px;
-
     letter-spacing: 5px;
-
     margin: 8px 0;
-
 }
-
 
 /* CLOSING MESSAGE */
 
 .fusion-closing {
-
     text-align: center;
-
     margin: 20px auto;
-
 }
 
 .fusion-closing p {
-
     font-family: 'Dancing Script', cursive;
-
     font-size: 25px;
-
     color: #a34b35;
-
 }
 
 /* End lunch */
@@ -1481,9 +1204,7 @@ margin-top: 0;
     padding: 20px;
 }
 
-
 /* INTRODUCTION */
-
 .food-specials-intro {
     max-width: 1000px;
     margin: 25px auto 35px;
@@ -1515,331 +1236,195 @@ margin-top: 0;
 
 
 /* SPECIALS CONTAINER */
-
 .food-specials-container {
-
     max-width: 1150px;
-
     margin: 30px auto;
-
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     gap: 30px;
-
     align-items: stretch;
-
 }
-
 
 /* INDIVIDUAL FOOD CARDS */
 
 .food-special-card {
-
     background-color: #fff;
-
     border: 3px solid #b89b67;
-
     border-radius: 12px;
-
     overflow: hidden;
-
     box-shadow: 0 5px 18px rgba(0,0,0,0.12);
-
     display: flex;
-
     flex-direction: column;
-
 }
 
-
 /* FOOD PHOTOGRAPHS */
-
 .food-special-image {
-
     width: 100%;
-
-    height: 300px;
-
-    overflow: hidden;
-
-    background-color: #eee;
-
+    height: auto;
+    overflow: visible;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .food-special-image img {
-
-    width: 100%;
-
-    height: 100%;
-
-    object-fit: cover;
-
     display: block;
-
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
 }
-
 
 /* FOOD CONTENT */
-
 .food-special-content {
-
     padding: 25px 30px 30px;
-
     flex: 1;
-
     display: flex;
-
     flex-direction: column;
-
 }
-
 
 /* FOOD HEADINGS */
-
 .food-special-heading {
-
     text-align: center;
-
     margin-bottom: 10px;
-
 }
-
 .food-special-heading h2 {
-
     font-family: 'Oswald', sans-serif;
-
     font-size: 30px;
-
     color: #742b2b;
-
     margin: 0;
-
 }
 
 .food-special-subtitle {
-
     font-family: 'Dancing Script', cursive;
-
     font-size: 24px;
-
     color: #8b5e3c;
-
     margin: 0;
-
 }
 
 
 /* PRICE */
 
 .food-special-price {
-
     background-color: #742b2b;
-
     color: white;
-
     font-family: 'Oswald', sans-serif;
-
     font-size: 32px;
-
     font-weight: 700;
-
     text-align: center;
-
     padding: 10px;
-
     margin: 10px auto 20px;
-
     width: 150px;
-
     border-radius: 8px;
-
 }
 
 .food-special-price span {
-
     display: block;
-
     font-family: 'Roboto Condensed', sans-serif;
-
     font-size: 13px;
-
     font-weight: 500;
-
     letter-spacing: 1px;
-
 }
-
 
 /* DESCRIPTION */
-
 .food-special-description {
-
     font-family: 'Roboto Condensed', sans-serif;
-
     font-size: 17px;
-
     line-height: 1.6;
-
     color: #453c30;
-
     text-align: center;
-
     margin: 0 0 20px;
-
 }
-
 
 /* DETAILS */
 
 .food-special-details {
-
     border-top: 2px solid #d6c4a3;
-
     padding-top: 18px;
-
 }
 
 .food-special-details h3 {
-
     font-family: 'Oswald', sans-serif;
-
     font-size: 21px;
-
     color: #742b2b;
-
     text-align: left;
-
     margin: 10px 0;
-
 }
 
 .food-special-details ul {
-
     list-style: none;
-
     padding: 0;
-
     margin: 0 0 20px;
-
 }
 
 .food-special-details li {
-
     font-family: 'Roboto Condensed', sans-serif;
-
     font-size: 16px;
-
     color: #453c30;
-
     padding: 6px 0 6px 25px;
-
     position: relative;
-
 }
 
 .food-special-details li::before {
-
     content: "✦";
-
     position: absolute;
-
     left: 0;
-
     color: #a34b35;
-
 }
 
 
 /* SPECIAL NOTE */
 
 .food-special-note {
-
     font-family: 'Dancing Script', cursive;
-
     font-size: 19px;
-
     color: #8b5e3c;
-
     line-height: 1.5;
-
     text-align: center;
-
     margin-top: 5px;
-
 }
-
 
 /* NICARAGUAN ORIGIN */
 
 .food-special-origin {
-
     font-family: 'Dancing Script', cursive;
-
     font-size: 24px;
-
     color: #a34b35;
-
     text-align: center;
-
     margin-top: auto;
-
     padding-top: 20px;
-
 }
 
-
 /* CLOSING MESSAGE */
-
 .food-specials-closing {
-
     text-align: center;
-
     max-width: 900px;
-
     margin: 40px auto 25px;
-
     padding: 20px;
-
     border-top: 3px solid #b89b67;
-
     border-bottom: 3px solid #b89b67;
-
 }
 
 .food-specials-closing h2 {
-
     font-family: 'Oswald', sans-serif;
-
     font-size: 30px;
-
     color: #742b2b;
-
     margin: 0;
-
 }
 
 .food-specials-closing .spanish-subtitle {
-
     font-family: 'Dancing Script', cursive;
-
     font-size: 27px;
-
     color: #8b5e3c;
-
     margin: 0;
-
 }
 
 .food-specials-closing p:last-child {
-
     font-family: 'Roboto Condensed', sans-serif;
-
     font-size: 16px;
-
     color: #453c30;
-
 }
 
 
@@ -2045,444 +1630,259 @@ letter-spacing: 4px;
     font-size: 25px;
 }
 
-/* Breakfast Lunch Start */
-.breakfast-page {
-
+   /* Breakfast Lunch Start */
+   .breakfast-page {
         padding: 10px;
-
     }
-
 
     .breakfast-intro {
-
         margin-top: 20px;
-
         padding: 0 10px;
-
     }
-
 
     .breakfast-intro h2 {
-
         font-size: 31px;
-
     }
-
 
     .breakfast-intro p {
-
         font-size: 16px;
-
     }
-
 
     .breakfast-menu-container {
-
         grid-template-columns: 1fr;
-
         margin: 15px auto;
-
         padding: 15px;
-
         gap: 20px;
-
     }
-
 
     .breakfast-menu-column {
-
         padding: 10px;
-
     }
-
 
     .breakfast-menu-column:first-child {
-
         border-right: none;
-
         border-bottom: 2px solid #d6c4a3;
-
         padding-bottom: 25px;
-
     }
-
 
     .breakfast-feature-image img {
-
         max-width: 230px;
-
         height: 230px;
-
     }
-
 
     .breakfast-section-heading h2 {
-
         font-size: 27px;
-
     }
-
 
     .breakfast-item h3 {
-
         font-size: 17px;
-
     }
-
 
     .breakfast-item-top span {
-
         font-size: 16px;
-
     }
-
 
     .breakfast-item p {
-
         font-size: 14px;
-
     }
-
 
     .breakfast-special-banner h2 {
-
         font-size: 16px;
-
         padding: 10px 12px;
-
     }
-
 
     .breakfast-closing p {
-
         font-size: 23px;
-
     }
-/* Breakfast Lunch End */
+    /* Breakfast Lunch End */
 
-/* Start lunch */
+    /* Start lunch */
 
-.fusion-page {
-
+    .fusion-page {
         padding: 10px;
-
     }
-
 
     .fusion-intro {
-
         margin-top: 20px;
-
         padding: 0 10px;
-
     }
-
 
     .fusion-intro h2 {
-
         font-size: 31px;
-
     }
-
 
     .fusion-intro p {
-
         font-size: 16px;
-
     }
-
 
     .fusion-menu-container {
-
         grid-template-columns: 1fr;
-
         margin: 15px auto;
-
         padding: 15px;
-
         gap: 15px;
-
     }
-
 
     .fusion-logo-column {
-
         border-right: none;
-
         border-bottom: 2px solid #d6c4a3;
-
         padding-bottom: 25px;
-
     }
-
 
     .fusion-logo-image img {
-
         max-width: 190px;
-
     }
-
 
     .fusion-menu-column {
-
         padding: 10px;
-
     }
-
 
     .fusion-section-heading h2 {
-
         font-size: 29px;
-
     }
-
 
     .fusion-item h3 {
-
         font-size: 17px;
-
     }
-
 
     .fusion-item-top span {
-
         font-size: 16px;
-
     }
-
 
     .fusion-item p {
-
         font-size: 14px;
-
     }
-
 
     .fusion-main-section {
-
         padding-top: 20px;
-
     }
-
 
     .fusion-main-heading h2 {
-
         font-size: 40px;
-
     }
-
 
     .fusion-main-heading h3 {
-
         font-size: 35px;
-
     }
-
 
     .fusion-main-heading p {
-
         font-size: 21px;
-
     }
-
 
     .fusion-main-grid {
-
         grid-template-columns: 1fr;
-
         gap: 15px;
-
     }
-
 
     .fusion-main-column {
-
         padding: 10px;
-
     }
-
 
     .fusion-main-column:first-child {
-
         border-right: none;
-
         border-bottom: 2px solid #d6c4a3;
-
         padding-bottom: 20px;
-
     }
-
 
     .fusion-order-message h2 {
-
         font-size: 20px;
-
     }
-
 
     .fusion-order-message p {
-
         font-size: 15px;
-
     }
-
 
     .fusion-special-banner h2 {
-
         font-size: 16px;
-
         padding: 10px 12px;
-
     }
-
 
     .fusion-closing p {
-
         font-size: 23px;
-
     }
 
-/* End lunch */
+    /* End lunch */
 
-/* Start Specials */
-
-.food-specials-page {
-
+    /* Start Specials */
+    .food-specials-page {
         padding: 10px;
-
     }
-
-
     .food-specials-intro {
-
         margin-top: 20px;
-
         padding: 0 10px;
-
     }
-
-
     .food-specials-intro h2 {
-
         font-size: 31px;
-
     }
-
-
     .food-specials-intro p {
-
         font-size: 16px;
-
     }
-
 
     /* STACK FOOD CARDS */
-
     .food-specials-container {
-
         grid-template-columns: 1fr;
-
         gap: 25px;
-
         margin: 20px auto;
-
     }
-
 
     /* FOOD IMAGES */
-
     .food-special-image {
-
-        height: 240px;
-
+    height: auto;
+    overflow: visible;
     }
 
+    .food-special-image img {
+       width: 100%;
+       height: auto;
+       object-fit: contain;
+    }
 
     /* FOOD CONTENT */
-
     .food-special-content {
-
         padding: 20px;
-
     }
-
 
     .food-special-heading h2 {
-
         font-size: 27px;
-
     }
-
 
     .food-special-subtitle {
-
         font-size: 22px;
-
     }
-
 
     .food-special-price {
-
         font-size: 29px;
-
         width: 135px;
-
     }
-
 
     .food-special-description {
-
         font-size: 16px;
-
     }
-
 
     .food-special-details h3 {
-
         font-size: 19px;
-
     }
-
 
     .food-special-details li {
-
         font-size: 15px;
-
     }
-
 
     .food-special-note {
-
         font-size: 18px;
-
     }
-
 
     .food-special-origin {
-
         font-size: 22px;
-
     }
-
 
     /* CLOSING */
-
     .food-specials-closing {
-
         margin: 25px auto;
-
         padding: 15px 10px;
-
     }
-
-
     .food-specials-closing h2 {
-
         font-size: 25px;
-
     }
 
-
-/* End Specials */
+    /* End Specials */
 
 } /* end of @media */
