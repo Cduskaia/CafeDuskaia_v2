@@ -310,5 +310,57 @@
     <p>© 2026 Café Duskaia Nicaragua</p>
   </div>
 </footer>
+
+<!-- NEW YEAR'S EVE POPUP -->
+<div id="eventPopup" class="popup-overlay">
+  <div class="popup-content">
+<button class="close-btn" onclick="closePopup()">&times;</button>
+
+<h2>🎉 NEW YEAR'S EVE! 🎉</h2>
+
+<h3>🎤 Karaoke Fun at Café Duskaia! 🎤</h3>
+
+<p>Come and join us for karaoke fun tonight!</p>
+
+<h2>7:00 PM – 12 MIDNIGHT</h2>
+
+<p>Help us ring in <strong>2027!</strong></p>
+
+<p>Great Fun • Great Music • Great Company!</p>
+
+<p>
+  <strong>
+    1007 South 9th Street<br>
+    Philadelphia, PA 19147
+  </strong>
+</p>
+  </div>
+</div>
+
+<!-- JAVASCRIPT GOES HERE -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+  const popup = document.getElementById("eventPopup");
+
+  // Show popup after 1.5 seconds every time the page loads
+  setTimeout(function() {
+
+    popup.style.display = "flex";
+
+    // Automatically close after 7 seconds
+    setTimeout(function() {
+      popup.style.display = "none";
+    }, 7000);
+
+  }, 1500);
+
+});
+
+function closePopup() {
+  document.getElementById("eventPopup").style.display = "none";
+}
+</script>
+
 </body>
 </html>
