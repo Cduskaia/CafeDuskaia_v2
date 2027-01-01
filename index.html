@@ -312,53 +312,7 @@
 </footer>
 
 <!-- NEW YEAR'S EVE POPUP -->
-<div id="eventPopup" class="popup-overlay">
-  <div class="popup-content">
-<button class="close-btn" onclick="closePopup()">&times;</button>
 
-<h3>🎉🎺🥁 HAPPY NEW YEAR 2027! 🥁🎺</h3>
-
-<h3>💃 Parade Fun at Café Duskaia🎶</h3>
-
-<p>☕Get Hot Drinks Before, During, And After The Parade🎊</p>
-
-<p><strong>Lets celebrate 2027!</strong></p>
-
-<p>Hot Drinks • Great Food • Great Company!</p>
-
-<p>
-  <strong>
-    1007 South 9th Street<br>
-    Philadelphia, PA 19147
-  </strong>
-</p>
-  </div>
-</div>
-
-<!-- JAVASCRIPT GOES HERE -->
-<script>
-document.addEventListener("DOMContentLoaded", function() {
-
-  const popup = document.getElementById("eventPopup");
-
-  // Show popup after 1.5 seconds every time the page loads
-  setTimeout(function() {
-
-    popup.style.display = "flex";
-
-    // Automatically close after 7 seconds
-    setTimeout(function() {
-      popup.style.display = "none";
-    }, 7000);
-
-  }, 1500);
-
-});
-
-function closePopup() {
-  document.getElementById("eventPopup").style.display = "none";
-}
-</script>
 
 </body>
 </html>
